@@ -1,0 +1,13 @@
+{
+  "version": 2,
+  "dgSpecHash": "dkbXQI1corXtnqLuz2DQ3k8eB7vo/yLnOHJcrA/Y1f0QcvLlrS445LKjNC65MscXl0l26w6mOqf3J3mx4S5atw==",
+  "success": true,
+  "projectFilePath": "C:\\Users\\LENOVO\\source\\repos\\PrevisionVentesARIMA\\PrevisionVentesARIMA.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\LENOVO\\.nuget\\packages\\accord\\3.8.0\\accord.3.8.0.nupkg.sha512",
+    "C:\\Users\\LENOVO\\.nuget\\packages\\accord.machinelearning\\3.8.0\\accord.machinelearning.3.8.0.nupkg.sha512",
+    "C:\\Users\\LENOVO\\.nuget\\packages\\accord.math\\3.8.0\\accord.math.3.8.0.nupkg.sha512",
+    "C:\\Users\\LENOVO\\.nuget\\packages\\accord.statistics\\3.8.0\\accord.statistics.3.8.0.nupkg.sha512"
+  ],
+  "logs": []
+}
